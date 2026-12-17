@@ -1,0 +1,26 @@
+{
+  "best_by_cv": "Logistic Regression",
+  "models": {
+    "Naive Bayes": {
+      "cv_f1": 0.9238,
+      "accuracy": 0.9836,
+      "precision": 0.975,
+      "recall": 0.8931,
+      "f1": 0.9323
+    },
+    "Logistic Regression": {
+      "cv_f1": 0.9297,
+      "accuracy": 0.9778,
+      "precision": 0.9154,
+      "recall": 0.9084,
+      "f1": 0.9119
+    },
+    "Linear SVM": {
+      "cv_f1": 0.924,
+      "accuracy": 0.9797,
+      "precision": 0.9365,
+      "recall": 0.9008,
+      "f1": 0.9183
+    }
+  }
+}

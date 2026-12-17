@@ -1,0 +1,15 @@
+{
+  "rows": 284807,
+  "frauds": 492,
+  "duplicates_kept": 1081,
+  "capacity_K": 285,
+  "test_rows": 56961,
+  "test_frauds": 75,
+  "review_cost": 5.0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "runtime_seconds": 572
+}

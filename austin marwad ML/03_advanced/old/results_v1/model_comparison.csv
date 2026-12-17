@@ -1,0 +1,6 @@
+model,pr_auc,pr_auc_sd,roc_auc,precision,recall,cost,saving_pct
+Random Forest,0.8102,0.0017,0.9571,0.4382,0.8208,3841.04,64.558
+Gradient Boosting,0.7535,0.0225,0.9501,0.7481,0.7133,4388.51,59.5064
+Hybrid (Boosting + anomaly features),0.7529,0.0191,0.9433,0.6976,0.7204,4507.38,58.4096
+Logistic Regression,0.7496,0.0,0.9775,0.1653,0.8495,4762.46,56.0559
+IsolationForest (unsupervised),0.0448,0.005,0.943,0.042,0.6738,10923.1533,-0.79

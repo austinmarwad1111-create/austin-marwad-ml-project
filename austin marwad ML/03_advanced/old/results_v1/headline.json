@@ -1,0 +1,11 @@
+{
+  "random_split_boosting_pr_auc": 0.6996582048277986,
+  "temporal_split_boosting_pr_auc": 0.7535019211684686,
+  "review_cost": 5.0,
+  "split_sizes": {
+    "train": 170235,
+    "val": 42559,
+    "test": 70932
+  },
+  "test_frauds": 93
+}

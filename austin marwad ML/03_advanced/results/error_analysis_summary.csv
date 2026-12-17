@@ -1,0 +1,7 @@
+,value
+test_frauds,75
+caught_by_LR,64
+caught_by_RF,63
+caught_by_both,62
+caught_by_either,65
+missed_by_both,10
